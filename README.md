@@ -40,6 +40,8 @@ Miru is a Windows app that saves, organises and plays your media in one place: v
 - **Skip sponsors and intros:** a button, or skip them every time.
 - 10-band equaliser, volume levelling between songs, crossfade and gapless playback, synced lyrics.
 - Make captions from speech for videos that have none.
+- **Translate captions** into other languages on your PC, with the free Translation add-on.
+- **Word-by-word lyrics** timed to the singing, with the free Lyrics sync add-on.
 - Chat replay beside saved Twitch videos.
 
 ### Free TV & Movies
@@ -76,6 +78,8 @@ Record programmes from the TV guide: schedule one, record now, or set rules that
 ### Multiview
 Watch 2 to 4 live channels at once, with the sound from the one you pick.
 
+![Multiview with two channels](screenshots/multiview.jpg)
+
 ### Real-Debrid
 Connect your own Real-Debrid premium account to browse, play and save your files from Miru.
 
@@ -86,11 +90,15 @@ See your own Sonarr, Radarr, Prowlarr and qBittorrent on your network: your seri
 
 ## Get it
 
-1. Join the **Insomnia** Discord server.
-2. Run **/store** and choose **Miru 7-day Trial** (free, once per Discord account) or **Miru Full** ($9.99, paid by Cash App or Bitcoin).
-3. Install Miru, open **Settings → Account** and press **Sign in with Discord**, using the same Discord account.
+1. **[Download Miru](https://github.com/HelloImOni/miru-advert/releases/latest)** and install it. Everything free works straight away.
+2. For the trial or Miru Full, join the **Insomnia** Discord server, run **/store** and choose **Miru 7-day Trial** (free, once per Discord account) or **Miru Full** ($9.99, paid by Cash App or Bitcoin).
+3. In Miru, open **Settings → Account** and press **Sign in with Discord**, using the same Discord account.
 
 Miru Full works on up to 3 PCs per buyer. Each PC is activated once in your browser, and keeps working when you're offline.
+
+## Updates
+
+**Settings → About → Check for updates** tells you when a newer Miru is out and opens its download. Install it over the old one; your library and settings stay.
 
 ## Requirements
 
@@ -98,6 +106,6 @@ Miru Full works on up to 3 PCs per buyer. Each PC is activated once in your brow
 - On first launch Miru downloads a few free parts it needs (about 1–2 minutes, once).
 - Per-app sound recording needs Windows 11.
 
-## Questions
+## Questions and problems
 
-Ask in the Insomnia Discord server.
+Ask in the Insomnia Discord server. If something goes wrong, **Settings → About → Save my logs…** saves a file you can send along. Miru sends no crash reports or usage data.
