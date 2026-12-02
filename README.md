@@ -2,7 +2,7 @@
 
 Miru is a Windows app that saves, organises and plays your media in one place: videos, music, streams, podcasts, photos and your own recordings. Paste a link and Miru saves it. Drop in your files and Miru sorts them into a tidy library. Watch it all in Miru's own player, on your TV, or with friends.
 
-**Miru is free to use.** Miru Full adds watch parties, recording rules, Multiview, Real-Debrid and My servers, for one payment of **$9.99**: no subscription, yours for life, on up to 3 PCs. You can try all of it free for 7 days.
+**Miru is free to use.** Miru Full adds watch parties, Live TV recording rules, Multiview, Real-Debrid and Connected apps, for one payment of **$9.99**: no subscription, yours for life, on up to 3 PCs. You can try all of it free for 7 days.
 
 ![Miru home screen](screenshots/home.jpg)
 
@@ -23,6 +23,7 @@ Miru is a Windows app that saves, organises and plays your media in one place: v
 ### Follow channels
 - Follow channels, playlists and podcasts, and new uploads save by themselves.
 - Get told when a followed YouTube, Twitch or Kick channel goes live, and record it automatically.
+- See your rules, upcoming automatic saves, activity and failures together in DVR. Live TV and Real-Debrid series rules join the same screen when you use those Full features.
 
 ### A library that organises itself
 - Movies, shows, music (artists, albums, songs, playlists), videos by channel, podcasts, photos and recordings, each with its own pages.
@@ -72,8 +73,8 @@ Everything above, plus:
 Watch together, in sync. You host from Miru; **your friends just open a link in their browser**, no Miru and no account needed. Up to 64 guests, an optional password, and the picture quality adapts to each guest's connection. Works from anywhere with your own free Cloudflare account, or through your router.
 
 
-### Recording rules
-Record programmes from the TV guide: schedule one, record now, or set rules that record every episode. Miru warns you when recordings overlap and reminds you before a programme starts.
+### Live TV recording rules
+Record programmes from the TV guide: schedule one, record now, or set rules that record every episode. Manage their upcoming recordings and activity alongside your other rules in DVR. Miru warns you when recordings overlap and reminds you before a programme starts.
 
 ### Multiview
 Watch 2 to 4 live channels at once, with the sound from the one you pick.
@@ -81,10 +82,10 @@ Watch 2 to 4 live channels at once, with the sound from the one you pick.
 ![Multiview with two channels](screenshots/multiview.jpg)
 
 ### Real-Debrid
-Connect your own Real-Debrid premium account to browse, play and save your files from Miru.
+Connect your own Real-Debrid premium account to browse, play and save your files from Miru. Search your own Prowlarr sources, add one result to Real-Debrid, or add a show to DVR to save new episodes automatically. Miru supplies no indexers or media catalogue.
 
-### My servers
-See your own Sonarr, Radarr, Prowlarr and qBittorrent on your network: your series, movies and queue in one place, with finished downloads added to your library. Miru shows and plays what your servers have; it doesn't search for anything itself.
+### Connected apps
+See your own Sonarr, Radarr, Prowlarr and qBittorrent on your network: your series, movies and queue in one place, with finished downloads added to your library. Search Prowlarr sources from the Real-Debrid screen and choose what to add.
 
 ---
 
