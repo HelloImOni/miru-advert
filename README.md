@@ -2,7 +2,7 @@
 
 Miru is a Windows app that saves, organises and plays your media in one place: videos, music, streams, podcasts, photos and your own recordings. Paste a link and Miru saves it. Drop in your files and Miru sorts them into a tidy library. Watch it all in Miru's own player, on your TV, or with friends.
 
-**Miru is free to use.** Miru Full adds watch parties, recording rules, Multiview, Real-Debrid and My servers, for one payment of **$9.99**: no subscription, yours for life, on up to 3 PCs. You can try all of it free for 7 days.
+**Miru is free to use.** Miru Full adds watch parties, recording rules, Multiview, Real-Debrid and Connected apps, for one payment of **$9.99**: no subscription, yours for life, on up to 3 PCs. You can try all of it free for 7 days.
 
 ![Miru home screen](screenshots/home.jpg)
 
@@ -83,8 +83,8 @@ Watch 2 to 4 live channels at once, with the sound from the one you pick.
 ### Real-Debrid
 Connect your own Real-Debrid premium account to browse, play and save your files from Miru.
 
-### My servers
-See your own Sonarr, Radarr, Prowlarr and qBittorrent on your network: your series, movies and queue in one place, with finished downloads added to your library. Miru shows and plays what your servers have; it doesn't search for anything itself.
+### Connected apps
+See your own Sonarr, Radarr, Prowlarr and qBittorrent on your network: your series, movies and queue in one place, with finished downloads added to your library. Miru shows and plays what they have; it doesn't search for anything itself.
 
 ---
 
@@ -92,7 +92,7 @@ See your own Sonarr, Radarr, Prowlarr and qBittorrent on your network: your seri
 
 1. **[Download Miru](https://github.com/HelloImOni/miru-advert/releases/latest)** and install it. Everything free works straight away.
 2. For the trial or Miru Full, join the **Insomnia** Discord server, run **/store** and choose **Miru 7-day Trial** (free, once per Discord account) or **Miru Full** ($9.99, paid by Cash App or Bitcoin).
-3. In Miru, open **Settings → Account** and press **Sign in with Discord**, using the same Discord account.
+3. In Miru, open **Settings → Account**, choose **I already have Full or a trial — sign in**, and sign in with the same Discord account. Then activate this PC.
 
 Miru Full works on up to 3 PCs per buyer. Each PC is activated once in your browser, and keeps working when you're offline.
 
