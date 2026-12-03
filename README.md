@@ -92,14 +92,14 @@ See your own Sonarr, Radarr, Prowlarr and qBittorrent on your network: your seri
 ## Get it
 
 1. **[Download Miru](https://github.com/HelloImOni/miru-advert/releases/latest)** and install it. Everything free works straight away.
-2. For the trial or Miru Full, join the **Insomnia** Discord server, run **/store** and choose **Miru 7-day Trial** (free, once per Discord account) or **Miru Full** ($9.99, paid by Cash App or Bitcoin).
-3. In Miru, open **Settings → Account** and press **Sign in with Discord**, using the same Discord account.
+2. For the trial or Miru Full, join the **[Insomnia Discord server](https://discord.gg/awoken)**, run **/store** and choose **Miru 7-day Trial** (free, once per Discord account) or **Miru Full** ($9.99, paid by Cash App or Bitcoin).
+3. In Miru, open **Settings → Account**, choose **I already have Full or a trial — sign in**, and sign in with the same Discord account. Then activate this PC.
 
 Miru Full works on up to 3 PCs per buyer. Each PC is activated once in your browser, and keeps working when you're offline.
 
 ## Updates
 
-**Settings → About → Check for updates** tells you when a newer Miru is out and opens its download. Install it over the old one; your library and settings stay.
+Miru checks for a newer version on its own and shows a **Download** button at the top when one is out. You can also check any time with **Settings → About → Check for updates**. Install the new one over the old; your library and settings stay.
 
 ## Requirements
 
@@ -109,4 +109,4 @@ Miru Full works on up to 3 PCs per buyer. Each PC is activated once in your brow
 
 ## Questions and problems
 
-Ask in the Insomnia Discord server. If something goes wrong, **Settings → About → Save my logs…** saves a file you can send along. Miru sends no crash reports or usage data.
+Ask in the **[Insomnia Discord server](https://discord.gg/awoken)**. If something goes wrong, **Settings → About → Save my logs…** saves a file you can send along. Miru sends no crash reports or usage data.
